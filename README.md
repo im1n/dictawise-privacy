@@ -1,5 +1,9 @@
-# DictaWise 聽寫通 privacy policy
+# DictaWise 聽寫通 privacy policy & support
 
-DictaWise 聽寫通 privacy policy, served with GitHub Pages.
+Served with GitHub Pages under the kosmaos.com custom domain of the im1n.github.io user site.
 
-https://im1n.github.io/dictawise-privacy/
+- Privacy policy: https://kosmaos.com/dictawise-privacy/
+- Support: https://kosmaos.com/dictawise-privacy/support/
+- Contact: support@kosmaos.com
+
+The old https://im1n.github.io/dictawise-privacy/ URLs redirect here automatically.
